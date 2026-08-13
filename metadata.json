@@ -1,0 +1,6 @@
+{
+  "name": "Bihari Babu Nostalgia",
+  "description": "A deeply nostalgic, cinematic visual & audio web experience honoring the rich heritage, culture, tunes, and memories of Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
